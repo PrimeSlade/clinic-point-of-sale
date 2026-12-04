@@ -7,14 +7,18 @@ import cors from "cors";
 import cookieParser from "cookie-parser";
 
 dotenv.config();
-const port = process.env.PORT;
-const frontEndOrigin = process.env.FRONT_END_ORIGIN;
+const port = process.env.PORT || 3000;
+const allowedOrigins = (process.env.FRONT_END_ORIGIN || "")
+  .split(",")
+  .map((origin) => origin.trim().replace(/\/+$/, ""))
+  .filter(Boolean);
 
 const app = express();
+app.set("trust proxy", 1);
 
 app.use(
   cors({
-    origin: frontEndOrigin,
+    origin: allowedOrigins.length <= 1 ? allowedOrigins[0] : allowedOrigins,
     credentials: true, //for cookies
   }),
 );

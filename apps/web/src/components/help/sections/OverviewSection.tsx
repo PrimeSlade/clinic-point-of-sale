@@ -5,7 +5,7 @@ const content = {
   en: {
     title: "Overview",
     intro:
-      "This system handles the day-to-day operations of Yaung Ni Oo Hospital — from registering patients and recording treatments to generating invoices and tracking expenses.",
+      "This system handles the day-to-day operations of Pi Publications Hospital — from registering patients and recording treatments to generating invoices and tracking expenses.",
     mapLabel: "Here is a quick map of how everything connects:",
     flow: [
       "Patient",
@@ -22,7 +22,7 @@ const content = {
   my: {
     title: "ခြုံငုံသုံးသပ်ချက်",
     intro:
-      "ဒီစနစ်က ရောင်နီဦးဆေးရုံရဲ့ နေ့စဉ်အလုပ်တွေကို စီမံခန့်ခွဲဖို့ ဖြစ်ပါတယ်။ လူနာစာရင်းသွင်းတာ၊ ကုသမှုမှတ်တမ်းတင်တာ၊ ဘေလ် (Invoice) ထုတ်တာနဲ့ အထွေထွေအသုံးစရိတ်တွေကို မှတ်သားတာတွေ လုပ်ဆောင်နိုင်ပါတယ်။",
+      "ဒီစနစ်က Pi Publications ဆေးရုံရဲ့ နေ့စဉ်အလုပ်တွေကို စီမံခန့်ခွဲဖို့ ဖြစ်ပါတယ်။ လူနာစာရင်းသွင်းတာ၊ ကုသမှုမှတ်တမ်းတင်တာ၊ ဘေလ် (Invoice) ထုတ်တာနဲ့ အထွေထွေအသုံးစရိတ်တွေကို မှတ်သားတာတွေ လုပ်ဆောင်နိုင်ပါတယ်။",
     mapLabel: "အလုပ်လုပ်ပုံ အဆင့်ဆင့်ကို အောက်မှာ ကြည့်နိုင်ပါတယ် -",
     flow: [
       "လူနာ",

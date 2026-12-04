@@ -16,7 +16,7 @@ const Login = () => {
               Secure POS Access
             </div>
             <p className="mt-6 text-sm uppercase tracking-[0.3em] text-white/70">
-              Yaung Ni Oo
+              Pi Publications
             </p>
             <h1 className="mt-4 text-4xl font-black leading-tight text-white sm:text-5xl">
               Clean login. Clear workflow.

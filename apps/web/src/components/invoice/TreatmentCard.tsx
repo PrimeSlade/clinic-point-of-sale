@@ -68,14 +68,6 @@ const TreatmentCard = ({
             </div>
           </div>
         </div>
-
-        <div className="flex-shrink-0">
-          <img
-            src="/images/YnoLogo.JPG"
-            alt="Yno Logo"
-            className="w-16 h-16 rounded-lg object-cover"
-          />
-        </div>
       </div>
     </div>
   );

@@ -2,11 +2,12 @@ import { Request, Response, NextFunction } from "express";
 import * as authService from "../services/auth.service";
 import { sendResponse } from "../utils/response";
 
+const isProduction = process.env.NODE_ENV === "production";
+
 const cookieOptions = {
   httpOnly: true,
-  secure: process.env.NODE_ENV === "production",
-  sameSite: "strict" as const,
-  // sameSite: "none", //for production
+  secure: isProduction,
+  sameSite: isProduction ? ("none" as const) : ("lax" as const),
   maxAge: 7 * 24 * 60 * 60 * 1000, // 7 days in milliseconds
   signed: true,
 };
@@ -38,7 +39,12 @@ const signup = async (req: Request, res: Response, next: NextFunction) => {
 };
 
 const logout = async (req: Request, res: Response, next: NextFunction) => {
-  res.clearCookie("posToken");
+  res.clearCookie("posToken", {
+    httpOnly: cookieOptions.httpOnly,
+    secure: cookieOptions.secure,
+    sameSite: cookieOptions.sameSite,
+    signed: cookieOptions.signed,
+  });
 
   sendResponse(res, 200, "Successfully logged out", null);
 };

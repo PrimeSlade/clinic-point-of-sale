@@ -16,14 +16,9 @@ const InvoicePreview = ({ data }: InvoiceProps) => {
 
   return (
     <div className="max-w-4xl mx-auto p-8 bg-white shadow-lg">
-      <img
-        src="/images/YnoLogo.JPG"
-        alt="Yno Logo"
-        className="w-16 h-16 rounded-lg object-cover mx-auto"
-      />
       <div className="flex justify-between items-start mb-8 pb-6 border-b-2 border-gray-300">
         <div>
-          <h1 className="text-2xl font-bold mb-2">Yaung Ni Oo</h1>
+          <h1 className="text-2xl font-bold mb-2">Pi Publications</h1>
           <p className="text-gray-600">
             #{generateInvoiceId(data!.id, data!.location.name)}
           </p>

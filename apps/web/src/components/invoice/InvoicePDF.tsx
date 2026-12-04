@@ -5,7 +5,6 @@ import {
   Text,
   StyleSheet,
   View,
-  Image,
 } from "@react-pdf/renderer";
 import { formatDate } from "@/utils/formatDate";
 import { generateInvoiceId } from "@/utils/formatText";
@@ -18,15 +17,6 @@ const styles = StyleSheet.create({
   container: {
     maxWidth: 600,
     margin: "0 auto",
-  },
-  logo: {
-    width: 64,
-    height: 64,
-    borderRadius: 8,
-    objectFit: "cover",
-    marginLeft: "auto",
-    marginRight: "auto",
-    marginBottom: 16,
   },
   header: {
     flexDirection: "row",
@@ -160,13 +150,10 @@ const InvoicePDF = ({ data }: InvoiceProps) => {
     <Document>
       <Page size="A4" style={styles.page}>
         <View style={styles.container}>
-          {/* Logo */}
-          <Image src="/images/YnoLogo.JPG" style={styles.logo} />
-
           {/* Header */}
           <View style={styles.header}>
             <View>
-              <Text style={styles.title}>Yaung Ni Oo</Text>
+              <Text style={styles.title}>Pi Publications</Text>
               <Text style={styles.invoiceId}>
                 #
                 {data?.id && data?.location?.name

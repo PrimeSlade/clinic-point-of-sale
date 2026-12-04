@@ -118,7 +118,7 @@ export function AppSidebar() {
               <div className="mt-5">
                 <div className="flex items-center justify-between px-4">
                   <div className="text-2xl font-bold text-black">
-                    Yaung Ni Oo
+                    Pi Publications
                   </div>
                   <SidebarTrigger />
                 </div>
