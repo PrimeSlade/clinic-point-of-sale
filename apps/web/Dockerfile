@@ -20,7 +20,16 @@ ENV VITE_URL=$VITE_URL
 
 RUN pnpm --filter @pos/web build
 
+# =========================
+# Production Runtime
+# =========================
+
 FROM nginx:alpine AS runtime
 
-COPY apps/web/nginx.conf /etc/nginx/conf.d/default.conf
+ARG NGINX_CONFIG=nginx.conf
+
+COPY apps/web/${NGINX_CONFIG} /etc/nginx/conf.d/default.conf
+
 COPY --from=build /app/apps/web/dist /usr/share/nginx/html
+
+EXPOSE 80
